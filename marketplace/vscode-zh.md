@@ -39,5 +39,4 @@ Git 分支隔离 · Markdown 笔记 · VS Code 与 JetBrains 共享项目数据 
 
 [问题反馈](https://github.com/LyOuYang/bookmarkai-plugin/issues) · [bookmarkai@outlook.com](mailto:bookmarkai@outlook.com) · QQ 群 613256990
 
-- **中文教程视频**: https://www.bilibili.com/video/BV1UFEh6EEuY/
 - 加QQ群参与活动，可获高折扣或免费激活码。

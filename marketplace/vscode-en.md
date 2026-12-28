@@ -37,4 +37,4 @@ Double-click **Release stock** to jump to `releaseStock(hold)` on line 11 of `ch
 
 Branch-specific bookmarks and diagrams · Markdown notes · Shared project data across VS Code and JetBrains IDEs · Diagram export (Pro)
 
-[GitHub Issues](https://github.com/LyOuYang/bookmarkai-plugin/issues) · [bookmarkai@outlook.com](mailto:bookmarkai@outlook.com)
+[GitHub Issues](https://github.com/LyOuYang/bookmarkai-plugin/issues) · [bookmarkai@outlook.com](mailto:bookmarkai@outlook.com) · QQ Group 613256990
