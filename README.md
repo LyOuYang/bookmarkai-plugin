@@ -8,7 +8,11 @@
 
 <h2 id="english">English</h2>
 
-**BookmarkAI** is a code bookmark and project knowledge tool built for the AI-assisted coding era.
+**BookmarkAI** is an AI code-understanding plugin for VS Code and JetBrains IDEs. It generates sequence diagrams and grouped code bookmarks from your codebase — double-click any diagram node or bookmark to jump to the exact line of source code.
+
+If you use AI coding assistants like Claude Code or Codex and need to understand, navigate, or review AI-generated or unfamiliar code, BookmarkAI gives you a visual map of how the code flows, plus shared project context that humans and AI maintain together.
+
+**Install:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=bookmarkai.bookmarkai) · [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/31868-bookmarkai) · [Open VSX](https://open-vsx.org/extension/bookmarkai/bookmarkai)
 
 It helps developers and AI build project context together: developers can manually mark important code locations, organize groups, and write notes; AI can generate bookmark candidates through BookmarkAI Skills, pointing out code it analyzed, changed, or recommends reviewing.
 
@@ -16,6 +20,7 @@ AI-generated candidates are staged first and reviewed by humans before becoming 
 
 ### Core Capabilities
 
+- **AI sequence diagrams from code**: generate a business sequence diagram (with a switchable flowchart view) for any flow, and double-click a node to open the exact source line. Use the `bookmarkai-sequence` Skill in Claude Code (`/bookmarkai-sequence`) or Codex (`$bookmarkai-sequence`).
 - **Shared project context for humans and AI**: manual bookmarks and AI-generated candidates become lasting project knowledge together.
 - **AI bookmark candidates**: AI uses BookmarkAI Skills to generate structured candidates for entry points, changed areas, risks, and review targets.
 - **Automatic AI batch intake**: validated Skill output appears in Staged Bookmarks automatically when the IDE sees a completed import batch.
@@ -64,7 +69,7 @@ AI-generated candidates are staged first and reviewed by humans before becoming 
 
 <h2 id="chinese">中文</h2>
 
-**BookmarkAI** 是一款面向 AI 编程时代的代码书签与项目知识管理工具。
+**BookmarkAI** 是一款 VS Code 与 JetBrains IDE 的 AI 代码理解插件：AI 从代码生成业务时序图和分组书签，双击图节点或书签直达源码行。适合用 Claude Code、Codex 等 AI 编程助手后，需要看懂、导航、审查 AI 生成代码或陌生代码的开发者。
 
 它帮助开发者和 AI 共同建设项目上下文：开发者可以手动标记关键代码、整理分组、记录笔记；AI 可以通过 BookmarkAI Skill 生成书签候选，标出它分析过、修改过或建议 Review 的位置。
 
