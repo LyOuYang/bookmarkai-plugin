@@ -1,0 +1,46 @@
+# BookmarkAI
+
+> BookmarkAI is a VS Code and JetBrains IDE plugin that uses AI to generate sequence diagrams and code bookmarks from your codebase. Double-click any diagram node or bookmark to jump to the exact line of source code. It is built for developers who use AI coding assistants (Claude Code, Codex) and need to understand, navigate, and review AI-generated or unfamiliar code.
+
+## What it does
+
+- Generate business sequence diagrams from code with AI, with a switchable flowchart view. Double-click a node to open the exact source line.
+- Grouped code bookmarks organized by feature, module, task, or review topic, with one-click navigation back to the code.
+- Key Notes: Markdown project knowledge (domain terms, design decisions, debugging notes) kept next to the code.
+- Git branch isolation: bookmarks and notes stay separated per branch.
+- Shared project data between VS Code and JetBrains IDEs via a `.bookmarkai/` directory that can be committed to Git, so a whole team shares the same code map.
+- AI-generated bookmark candidates are staged for human review before becoming official bookmarks.
+
+## AI Skills
+
+BookmarkAI ships four Skills for AI coding assistants. In Claude Code use `/`, in Codex use `$`:
+
+- `bookmarkai-sequence`: generate a sequence diagram (with flowchart view) for a business flow.
+- `bookmarkai-workflow`: generate bookmarks for the key steps of a feature or workflow.
+- `bookmarkai-full`: scan a project and generate grouped bookmarks for entry points, modules, and core flows.
+- `bookmarkai-changes`: generate review bookmarks for current uncommitted code changes.
+
+## Who it is for
+
+- Developers onboarding to an unfamiliar codebase who want an AI-generated map of how the code flows.
+- Developers reviewing AI-generated code who need to jump from a diagram or bookmark straight to the source line.
+- Teams that want shared, version-controlled project context for both humans and AI assistants.
+
+## Install
+
+- VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=bookmarkai.bookmarkai
+- JetBrains Marketplace (IntelliJ IDEA and other JetBrains IDEs): https://plugins.jetbrains.com/plugin/31868-bookmarkai
+- Open VSX (VSCodium, Antigravity, and other VS Code forks): https://open-vsx.org/extension/bookmarkai/bookmarkai
+
+## Links
+
+- GitHub repository: https://github.com/LyOuYang/bookmarkai-plugin
+- Issues and feedback: https://github.com/LyOuYang/bookmarkai-plugin/issues
+- Support email: bookmarkai@outlook.com
+
+## Facts
+
+- Platforms: VS Code, JetBrains IDEs (including IntelliJ IDEA), Open VSX-compatible editors.
+- Current version: 2026.2.1.
+- Pricing: freemium; core features are free, diagram export is a Pro feature.
+- Category: AI code understanding, sequence diagram generation, code bookmarks, code navigation, developer productivity.
